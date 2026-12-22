@@ -6,17 +6,19 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 
 **[Vai alla pagina di download](https://paolozu.github.io/zuTune-download/)**
 
-| | Versione 0.1.5 | |
+| | Versione 0.2.0 | |
 |---|---|---|
-| **Mac** | [zuTune-0.1.5.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.1.5/zuTune-0.1.5.dmg) | macOS 12 o più recente, 36 MB |
-| **Windows** | [zuTune-0.1.5-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.1.5/zuTune-0.1.5-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
+| **Mac** | [zuTune-0.2.0.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.2.0/zuTune-0.2.0.dmg) | macOS 12 o più recente, 37 MB |
+| **Windows** | [zuTune-0.2.0-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.2.0/zuTune-0.2.0-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
 
 ## Cosa fa
 
 - **Una cartella per playlist.** Premi Sync: arrivano i brani nuovi, se ne vanno quelli che hai tolto (nel Cestino, mai cancellati).
 - **Forme d'onda ovunque.** Vedi l'energia di un brano prima di ascoltarlo e salti dritto ai punti forti.
+- **Scaletta del set.** Un ordine con key e BPM che si mixano e l'energia che vuoi tu, da ritoccare e salvare come cartella.
+- **Radar delle uscite.** Le novità degli artisti che hai già in libreria.
 - **Qualità in chiaro.** Ti dice quali file non sono da serata e li sostituisce quando importi quelli buoni.
-- **Statistiche.** BPM, key, anno, artisti e label della tua libreria, e cosa suoni davvero se usi DJUCED.
+- **Statistiche.** BPM, key, anno, artisti e label della tua libreria, e cosa suoni davvero se usi DJUCED, con il diario delle tue registrazioni.
 
 <img src="img/tracce.webp" alt="L'elenco dei brani di una playlist con il player aperto">
 
