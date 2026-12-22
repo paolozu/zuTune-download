@@ -6,10 +6,10 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 
 **[Vai alla pagina di download](https://paolozu.github.io/zuTune-download/)**
 
-| | Versione 0.2.1 | |
+| | Versione 0.3.0 | |
 |---|---|---|
-| **Mac** | [zuTune-0.2.1.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.2.1/zuTune-0.2.1.dmg) | macOS 12 o più recente, 37 MB |
-| **Windows** | [zuTune-0.2.1-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.2.1/zuTune-0.2.1-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
+| **Mac** | [zuTune-0.3.0.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.3.0/zuTune-0.3.0.dmg) | macOS 12 o più recente, 37 MB |
+| **Windows** | [zuTune-0.3.0-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.3.0/zuTune-0.3.0-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
 
 ## Cosa fa
 
