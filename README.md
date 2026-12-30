@@ -6,10 +6,10 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 
 **[Vai alla pagina di download](https://paolozu.github.io/zuTune-download/)**
 
-| | Versione 0.9.0 | |
+| | Versione 0.9.1 | |
 |---|---|---|
-| **Mac** | [zuTune-0.9.0.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.9.0/zuTune-0.9.0.dmg) | macOS 12 o più recente, 37 MB |
-| **Windows** | [zuTune-0.9.0-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.9.0/zuTune-0.9.0-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
+| **Mac** | [zuTune-0.9.1.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.9.1/zuTune-0.9.1.dmg) | macOS 12 o più recente, 37 MB |
+| **Windows** | [zuTune-0.9.1-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.9.1/zuTune-0.9.1-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
 
 ## Cosa fa
 
@@ -19,7 +19,7 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 - **Chiavetta per la serata.** Le playlist su USB nel formato delle console Pioneer DJ e AlphaTheta, con i cue di DJUCED. È nuova: provala sulla console prima della serata.
 - **Cerca mix.** Remix, edit e bootleg di un brano su SoundCloud, YouTube e Bandcamp, da ascoltare e aggiungere alla stessa playlist.
 - **Cartelle automatiche.** Regole come «128-132 BPM, energia da 7, mai suonati», aggiornate a ogni Sync. Le tue cartelle non cambiano e i brani non occupano altro spazio.
-- **Dal telefono.** La tua libreria su iPhone o Android anche fuori casa, con Tailscale: ascolti, guardi il Radar e lanci il Sync.
+- **Dal telefono.** La tua libreria su iPhone o Android anche fuori casa, con Tailscale: ascolti, guardi il Radar e lanci il Sync. Tenendo premuto hai le azioni del tasto destro.
 - **Hot cue ovunque.** Se usi DJUCED, un hot cue messo su un brano vale in tutte le cartelle dove sta, e se lo sposti si sposta in tutte.
 - **Radar.** Le novità degli artisti che hai già in libreria, e i remix appena usciti dei brani che suoni di più in DJUCED.
 - **Confronto.** Un tuo pezzo accanto a una playlist: volume, bassi e acuti, struttura.
