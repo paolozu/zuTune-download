@@ -6,10 +6,10 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 
 **[Vai alla pagina di download](https://paolozu.github.io/zuTune-download/)**
 
-| | Versione 0.9.3 | |
+| | Versione 0.9.4 | |
 |---|---|---|
-| **Mac** | [zuTune-0.9.3.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.9.3/zuTune-0.9.3.dmg) | macOS 12 o più recente, 37 MB |
-| **Windows** | [zuTune-0.9.3-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.9.3/zuTune-0.9.3-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
+| **Mac** | [zuTune-0.9.4.dmg](https://github.com/paolozu/zuTune-download/releases/download/v0.9.4/zuTune-0.9.4.dmg) | macOS 12 o più recente, 37 MB |
+| **Windows** | [zuTune-0.9.4-Setup.exe](https://github.com/paolozu/zuTune-download/releases/download/v0.9.4/zuTune-0.9.4-Setup.exe) | Windows 10 e 11 a 64 bit, 12 MB, ancora in prova |
 
 ## Cosa fa
 
@@ -21,7 +21,7 @@ zuTune segue le playlist che hai già su Spotify, SoundCloud e Bandcamp e le tie
 - **Cartelle automatiche.** Regole come «128-132 BPM, energia da 7, mai suonati», aggiornate a ogni Sync. Le tue cartelle non cambiano e i brani non occupano altro spazio.
 - **Dal telefono.** La tua libreria su iPhone o Android anche fuori casa, con Tailscale: ascolti, guardi il Radar e lanci il Sync. Tenendo premuto hai le azioni del tasto destro.
 - **Hot cue ovunque.** Se usi DJUCED, un hot cue messo su un brano vale in tutte le cartelle dove sta, e se lo sposti si sposta in tutte.
-- **Radar.** Le novità degli artisti che hai già in libreria, e i remix appena usciti dei brani che suoni di più in DJUCED.
+- **Radar.** Le novità degli artisti che hai già in libreria, da ascoltare prima di scaricarle, e i remix appena usciti dei brani che suoni di più in DJUCED.
 - **Confronto.** Un tuo pezzo accanto a una playlist: volume, bassi e acuti, struttura.
 - **Qualità in chiaro.** Vedi com'è ogni file, quali suonano a volume basso, e li sostituisce quando importi quelli buoni.
 - **Statistiche.** BPM, key, anno, artisti e label della tua libreria, e cosa suoni davvero se usi DJUCED, con il diario delle tue registrazioni.
